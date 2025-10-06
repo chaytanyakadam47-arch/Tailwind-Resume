@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-100 p-5">
+
+  <div class="max-w-xl mx-auto bg-white p-4 rounded shadow">
+    <h1 class="text-2xl font-bold text-center text-blue-600">Chaitanya Kadam</h1>
+    <p class="text-center text-gray-600">Web Developer | Java Learner</p>
+
+    <!-- Buttons to switch sections -->
+    <div class="flex justify-center gap-2 mt-4">
+      <button onclick="show('about')" class="bg-blue-500 text-white px-3 py-1 rounded">About</button>
+      <button onclick="show('skills')" class="bg-blue-500 text-white px-3 py-1 rounded">Skills</button>
+      <button onclick="show('projects')" class="bg-blue-500 text-white px-3 py-1 rounded">Projects</button>
+    </div>
+
+    <!-- Sections -->
+    <div id="about" class="mt-4">
+      <h2 class="text-xl font-semibold">About Me</h2>
+      <p>I love building websites and learning Java. I host my projects on InfinityFree.</p>
+    </div>
+
+    <div id="skills" class="mt-4 hidden">
+      <h2 class="text-xl font-semibold">Skills</h2>
+      <ul class="list-disc list-inside">
+        <li>HTML, CSS, Bootstrap , Tailwind , Git , Github, Java , Javascript</li>
+        <li>PHP, MySQL</li>
+        <li>Java Basics</li>
+      </ul>
+    </div>
+
+    <div id="projects" class="mt-4 hidden">
+      <h2 class="text-xl font-semibold">Projects</h2>
+      <ul class="list-disc list-inside">
+        <li>Enquiry Form with PHP & MySQL</li>
+        <li>Cricket Game</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Simple JS to toggle sections -->
+  <script>
+    function show(id) {
+      document.getElementById('about').classList.add('hidden');
+      document.getElementById('skills').classList.add('hidden');
+      document.getElementById('projects').classList.add('hidden');
+      document.getElementById(id).classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
